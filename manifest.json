@@ -1,0 +1,16 @@
+{
+  "name": "EJ Fast",
+  "short_name": "EJ Fast",
+  "description": "EJ Fast — Office board, diary, reminders, dues & more for BCCL EJA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0D0D1A",
+  "theme_color": "#7C6AFF",
+  "orientation": "portrait-primary",
+  "categories": ["productivity","lifestyle","utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
